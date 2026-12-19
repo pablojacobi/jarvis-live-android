@@ -1,0 +1,4 @@
+# Default gitleaks rules. Path allowlists are added only after a finding is
+# confirmed to be a third-party binary or a test asset, not a credential.
+[extend]
+useDefault = true

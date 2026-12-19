@@ -1,0 +1,43 @@
+Third-party components bundled in the Jarvis Live Android app
+=============================================================
+
+The full Apache License 2.0 text is bundled as
+third_party/LICENSE-APACHE-2.0 and assets/third_party/LICENSE-APACHE-2.0.
+
+1. TensorFlow Lite Micro audio frontend
+   Files: app/src/main/cpp/tensorflow/lite/experimental/microfrontend/
+   Copyright 2018 The TensorFlow Authors.
+   License: Apache License 2.0; full text in LICENSE-APACHE-2.0 (see above).
+   Vendored from tensorflow/tensorflow at commit
+   96c8ad77f2ff6473efe148c1a0ea9c924b64a5c9 (the last change to these files;
+   content verified byte-identical to master ceb830d16e97244ad97cef654fa1bf37c61d14f5).
+   Path: tensorflow/lite/experimental/microfrontend/lib/
+   Source: https://github.com/tensorflow/tensorflow/tree/96c8ad77f2ff6473efe148c1a0ea9c924b64a5c9/tensorflow/lite/experimental/microfrontend/lib
+
+2. kissfft
+   Files: app/src/main/cpp/kissfft/
+   Copyright (c) 2003-2010, Mark Borgerding.
+   License: BSD 3-Clause; full text in kissfft/COPYING.
+   Vendored version: v1.3.0 (tag v130), modified from upstream: the
+   out-of-place FFT memcpy in kiss_fft.c is commented out, as in the copy that
+   ships with the frontend above, and extern "C++" guards are added in
+   kiss_fft.h and tools/kiss_fftr.h.
+   Source: https://github.com/mborgerding/kissfft/tree/v130
+
+3. JNI wrapper
+   File: app/src/main/cpp/MicroFrontend.cpp
+   Adapted from the microfeatures module of the Ava project at commit
+   2c76f5106597b309ab97d4d586c24c5d872c85ae, Copyright the Ava authors,
+   licensed under the Apache License 2.0, and modified for Jarvis Live.
+   License: Apache License 2.0; full text in LICENSE-APACHE-2.0 (see above).
+   Source: https://github.com/brownard/Ava/tree/2c76f5106597b309ab97d4d586c24c5d872c85ae
+
+4. microWakeWord "hey_jarvis" model (models/v2/hey_jarvis.tflite and .json)
+   Files: app/src/main/assets/wakewords/
+   Copyright Kevin Ahrendt.
+   License: Apache License 2.0; see LICENSE and NOTICE in the same folder.
+   Vendored from esphome/micro-wake-word-models at commit
+   40ff33f57f8fc6ad71a75ef085abbf742495b225.
+   SHA-256 of hey_jarvis.tflite:
+   21a7976add39ee24ec96c63d96b7aaa18e24d1d9824b963e451da8feb4b78b77
+   Source: https://github.com/esphome/micro-wake-word-models/tree/40ff33f57f8fc6ad71a75ef085abbf742495b225

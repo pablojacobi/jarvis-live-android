@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jarvis Live</string>
+    <string name="subtitle">Detección local de «Hey Jarvis» en el dispositivo</string>
+    <string name="notification_title">Jarvis está escuchando</string>
+    <string name="notification_text">Detector de «Hey Jarvis» en marcha</string>
+    <string name="notification_channel_name">Escucha de «Hey Jarvis»</string>
+    <string name="notification_detections">Detecciones: %1$d</string>
+    <string name="notification_stop">Detener</string>
+    <string name="notification_stopped">Jarvis dejó de escuchar: toca para reactivar</string>
+    <string name="start">Empezar a escuchar</string>
+    <string name="stop">Detener</string>
+    <string name="reset_counter">Poner el contador a cero</string>
+    <string name="count_label">%1$d</string>
+    <string name="threshold_label">Umbral de detección: %1$s (más alto = menos falsos positivos)</string>
+    <string name="battery_button">Permitir funcionamiento sin optimización de batería</string>
+    <string name="battery_ok">Batería: esta app está exenta de la optimización.</string>
+    <string name="battery_pending">Batería: la app aún puede ser detenida por la optimización.</string>
+    <string name="listening">Escuchando…</string>
+    <string name="starting">Arrancando el servicio…</string>
+    <string name="stopped">Detenido.</string>
+    <string name="last_detection">Detectado. Última puntuación: %1$s</string>
+    <string name="need_mic">Falta el permiso de micrófono.</string>
+    <string name="howto">1. Concede el permiso de micrófono y pulsa «Empezar a escuchar».\n2. Establece la app como exenta de optimización de batería.\n3. Bloquea la pantalla y di «Hey Jarvis», dejando al menos dos segundos entre intentos.\n4. Desbloquea y lee el contador y logcat (etiqueta JarvisWake).</string>
+</resources>

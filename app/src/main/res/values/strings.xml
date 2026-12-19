@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jarvis Live</string>
+    <string name="subtitle">Local \"Hey Jarvis\" detection on the device</string>
+    <string name="notification_title">Jarvis is listening</string>
+    <string name="notification_text">\"Hey Jarvis\" detector running</string>
+    <string name="notification_channel_name">\"Hey Jarvis\" listening</string>
+    <string name="notification_detections">Detections: %1$d</string>
+    <string name="notification_stop">Stop</string>
+    <string name="notification_stopped">Jarvis stopped listening: tap to restart</string>
+    <string name="start">Start listening</string>
+    <string name="stop">Stop</string>
+    <string name="reset_counter">Reset counter</string>
+    <string name="count_label">%1$d</string>
+    <string name="threshold_label">Detection threshold: %1$s (higher = fewer false positives)</string>
+    <string name="battery_button">Allow running without battery optimization</string>
+    <string name="battery_ok">Battery: this app is exempt from optimization.</string>
+    <string name="battery_pending">Battery: the app can still be stopped by optimization.</string>
+    <string name="listening">Listening…</string>
+    <string name="starting">Starting the service…</string>
+    <string name="stopped">Stopped.</string>
+    <string name="last_detection">Detected. Last score: %1$s</string>
+    <string name="need_mic">Microphone permission is missing.</string>
+    <string name="howto">1. Grant microphone permission and tap Start listening.\n2. Exempt the app from battery optimization.\n3. Lock the screen and say \"Hey Jarvis\", pausing at least two seconds between tries.\n4. Unlock and read the counter and logcat (tag JarvisWake).</string>
+</resources>
